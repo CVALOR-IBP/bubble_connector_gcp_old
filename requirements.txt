@@ -1,0 +1,7 @@
+# Last updated: 2025-01-27 16:35:58 CST
+Flask==3.1.0
+Werkzeug==3.1.3
+pg8000==1.31.2
+SQLAlchemy==2.0.24
+cloud-sql-python-connector==1.9.1
+python-dotenv==1.0.1

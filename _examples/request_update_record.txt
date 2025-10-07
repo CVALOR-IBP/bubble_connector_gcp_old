@@ -1,0 +1,10 @@
+# Last updated: 2025-01-27 16:19:24 CST
+curl -X POST \
+  -H "Content-Type: application/json" \
+  -d '{
+        "app_type": "user",
+        "app_version": "live",
+        "record_action": "UPDATE",
+        "record_id": "1690939466470x962632263406620000"
+      }' \
+  http://localhost:8080/recordupdate
